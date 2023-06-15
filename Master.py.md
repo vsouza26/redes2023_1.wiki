@@ -41,7 +41,7 @@ minion_msg.append(tam_arq)
 Socket iniciou uma conexão para executar o comando "add".
 
 ### add_minion(socket,addr)
-Adiciona minion a lista de minions utilizáveis pelo mestre.
+Adiciona minion disponível em minion_list
 
 ### start_server()
 Inicia o servidor
